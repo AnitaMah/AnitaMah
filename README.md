@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Anita 👋
 
-<!--
-**AnitaMah/AnitaMah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering student from Ukraine, now in Heilbronn, Germany. I started with C and system programming at Chernihiv Polytechnic, and now I study at 42 Heilbronn. I'm most interested in algorithms, data and AI.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | What it is | Stack |
+|---|---|---|
+| [**math_world**](https://github.com/AnitaMah/math_world) | Gamified maths platform for Ukrainian students (grades 5–6). It turns scanned textbooks into exercises that are checked automatically, using an OCR + Vision-LLM pipeline, and has 650+ tests | Python, Django, OpenCV, Tesseract, Gemini |
+| [**DevLog**](https://github.com/AnitaMah/DevLog) | Desktop knowledge base for programming notes: modules, tags, search, code-folder import | Flutter, Dart, Hive |
+| [**Cafe**](https://github.com/AnitaMah/Cafe) | Responsive café website and a matching mobile app that share one design system · [live site](https://anitamah.github.io/Cafe/naomis-coffee-club/) | HTML, CSS, JS, Flutter |
+| [**Tonyas_bags**](https://github.com/AnitaMah/Tonyas_bags) | Storefront for handmade beaded bags | Python, Django |
+
+## Skills
+
+**Languages:** C · Python · Java · Dart · HTML/CSS · x86 Assembly
+**Tools:** Linux / Unix shell · Git · Django · Flutter · Make
+
+My 42 Heilbronn projects (C, Linux) are private, as the school's rules require. I can show them on request.
+
+## Languages I speak
+
+Ukrainian (native) · German (B1) · English (B1)
